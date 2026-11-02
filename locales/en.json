@@ -27,5 +27,17 @@
         "keybind": "Throw the weapon",
         "pickup": "Pick up the weapon",
         "no_space": "No room in your inventory for the weapon."
+    },
+    "vehicledamage": {
+        "inside_vehicle": "Get out of the vehicle to use the kit.",
+        "no_vehicle": "No vehicle nearby.",
+        "go_to_engine": "Stand by the vehicle engine.",
+        "too_healthy": "The engine is still fine, it needs the advanced kit.",
+        "repairing": "Repairing the vehicle...",
+        "repaired": "Vehicle repaired!",
+        "cleaning": "Cleaning the vehicle...",
+        "cleaned": "Vehicle cleaned!",
+        "canceled": "Canceled.",
+        "driver_required": "Sit in the driver seat to repair."
     }
 }

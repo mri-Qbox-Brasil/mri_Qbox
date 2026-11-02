@@ -377,6 +377,19 @@ lib.callback.register('mri_Qbox:inventory:qstashes', function(source)
     return { success = true, stashes = list }
 end)
 
+-- Benches of the mri_Qcrafting panel, shown on the Crafting tab (both ways: ours go there through SetExternalBenches).
+lib.callback.register('mri_Qbox:inventory:qcrafting', function(source)
+    if not isAdmin(source) then return { success = false, message = 'no_permission' } end
+    if GetResourceState('mri_Qcrafting') ~= 'started' then return { success = false, message = 'missing' } end
+    local ok, benches = pcall(function() return exports.mri_Qcrafting:GetBenches() end)
+    if not ok or type(benches) ~= 'table' then return { success = false, message = 'missing' } end
+    local list = {}
+    for _, bench in ipairs(benches) do
+        list[#list + 1] = { id = bench.id, label = bench.label, recipes = #(type(bench.recipes) == 'table' and bench.recipes or {}), disabled = bench.disabled == true }
+    end
+    return { success = true, benches = list }
+end)
+
 -- Shops other resources register in ox_inventory (bossmenu, pharmacies, dealers): listed on the Lojas tab, edited where they live.
 local externalShops = {}
 

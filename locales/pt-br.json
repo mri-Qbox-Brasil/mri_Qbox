@@ -27,5 +27,17 @@
         "keybind": "Arremessar a arma",
         "pickup": "Pegar a arma",
         "no_space": "Sem espaço no inventário para a arma."
+    },
+    "vehicledamage": {
+        "inside_vehicle": "Saia do veículo para usar o kit.",
+        "no_vehicle": "Nenhum veículo por perto.",
+        "go_to_engine": "Fique do lado do motor do veículo.",
+        "too_healthy": "O motor ainda está bom, precisa do kit avançado.",
+        "repairing": "Consertando o veículo...",
+        "repaired": "Veículo consertado!",
+        "cleaning": "Limpando o veículo...",
+        "cleaned": "Veículo limpo!",
+        "canceled": "Cancelado.",
+        "driver_required": "Sente no banco do motorista para consertar."
     }
 }

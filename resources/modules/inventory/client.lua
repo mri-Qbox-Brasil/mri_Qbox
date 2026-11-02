@@ -61,6 +61,22 @@ RegisterNUICallback('inventoryQstashes', function(_, cb)
     cb(lib.callback.await('mri_Qbox:inventory:qstashes', false) or { success = false })
 end)
 
+-- Benches of the mri_Qcrafting panel, shown on the Crafting tab (nil when that resource is off).
+RegisterNUICallback('inventoryQcrafting', function(_, cb)
+    cb(lib.callback.await('mri_Qbox:inventory:qcrafting', false) or { success = false })
+end)
+
+RegisterNUICallback('inventoryOpenQcrafting', function(data, cb)
+    cb(true)
+    if GetResourceState('mri_Qcrafting') ~= 'started' then return end
+    if type(data) == 'table' and data.embedded == true and GetResourceState('mri_Qadmin') == 'started' then
+        pcall(function() exports.mri_Qadmin:OpenPlugin('crafting') end)
+        return
+    end
+    Mri.closePanel(false)
+    TriggerEvent('mri_Qcrafting:client:open', type(data) == 'table' and tonumber(data.id) or nil)
+end)
+
 -- Shops other resources register in ox_inventory, shown on the Lojas tab.
 RegisterNUICallback('inventoryExternalShops', function(_, cb)
     cb(lib.callback.await('mri_Qbox:inventory:externalShops', false) or { success = false })
