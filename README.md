@@ -244,9 +244,10 @@ trocar nas configurações do FiveM. As teclas vindas do qbx_smallresources mant
 
 ### F9: menu do jogador
 
-Identificação (`/id`), Emprego (`/job`), Gangue (`/gang`), Ver Reputação (`/rep`), Ver
-Habilidades (`/skill`) e Waypoints (limpar marcadores e configurações). "Gerenciar Emprego"
-e "Gerenciar Gangue" aparecem pra chefe ou recrutador, segundo o `mri_Qbossmenu`.
+Identificação (`/id`), Emprego (`/job`), Gangue (`/gang`), Personagem (com o `mri_Qrpg`,
+que abre a janela dele; com o `cw-rep`, Ver Reputação em `/rep` e Ver Habilidades em
+`/skill`) e Waypoints (limpar marcadores e configurações). "Gerenciar Emprego" e "Gerenciar
+Gangue" aparecem pra chefe ou recrutador, segundo o `mri_Qbossmenu`.
 
 ### F10: menu de administração
 

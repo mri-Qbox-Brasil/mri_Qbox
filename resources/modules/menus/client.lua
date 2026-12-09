@@ -177,8 +177,13 @@ local function AbrirMenuJogador()
     if canManage("gang", PlayerData) then
         table.insert(options, addMenuItem('Gerenciar Gangue', 'users', 'Configurações da gangue.', ExecuteCommand, '+tablet:gang'))
     end
-    table.insert(options, addMenuItem('Ver Reputação', 'book', 'Exibir o nível de reputação do seu personagem.', ExecuteCommand, 'rep'))
-    table.insert(options, addMenuItem('Ver Habilidades', 'fa-solid fa-book-bookmark', 'Exibir o nível de habilidades do seu personagem.', ExecuteCommand, 'skill'))
+    -- mri_Qrpg shows everything in one window; the two lists remain for cw-rep
+    if GetResourceState('mri_Qrpg') == 'started' then
+        table.insert(options, addMenuItem('Personagem', 'fas fa-user', 'Nível, especializações, missões e coleção.', function() exports.mri_Qrpg:openWindow() end))
+    else
+        table.insert(options, addMenuItem('Ver Reputação', 'book', 'Exibir o nível de reputação do seu personagem.', ExecuteCommand, 'rep'))
+        table.insert(options, addMenuItem('Ver Habilidades', 'fa-solid fa-book-bookmark', 'Exibir o nível de habilidades do seu personagem.', ExecuteCommand, 'skill'))
+    end
     -- mri_Qblips 2.1+ adds its own item through AddPlayerMenu, only for who may open it.
     if not HasGpsStudio() and GetResourceState('pickle_waypoints') == 'started' then
         table.insert(options, addMenuItem('Waypoints', 'location-dot', 'Configurações do sistema de waypoints (ponto de referência).', AbrirMenuWaypoints, nil, true))

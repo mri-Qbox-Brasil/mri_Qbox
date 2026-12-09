@@ -17,6 +17,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Dinheiro?",
+		client = {
+			image = "nui://mri_Qbox/images/items/markedbills.png",
+		},
 	},
 	["rolling_paper"] = {
 		label = "Seda",
@@ -25,7 +28,7 @@ return {
 		close = true,
 		description = "Papel feito especificamente para enrolar e fumar tabaco ou cannabis.",
 		client = {
-			image = "rolling_paper.png",
+			image = "nui://mri_Qbox/images/items/rolling_paper.png",
 		},
 	},
 -- drogas
@@ -36,7 +39,7 @@ return {
 		close = false,
 		description = "Um simples regador",
 		client = {
-			image = "watering_can.png",
+			image = "nui://mri_Qbox/images/items/watering_can.png",
 		},
 	},
 	["fertilizer"] = {
@@ -46,7 +49,7 @@ return {
 		close = false,
 		description = "Fertilizante simples.",
 		client = {
-			image = "fertilizer.png",
+			image = "nui://mri_Qbox/images/items/fertilizer.png",
 		},
 	},
 	["advanced_fertilizer"] = {
@@ -56,7 +59,7 @@ return {
 		close = false,
 		description = "Fertilizante com muitos nutrientes.",
 		client = {
-			image = "advanced_fertilizer.png",
+			image = "nui://mri_Qbox/images/items/advanced_fertilizer.png",
 		},
 	},
 	["liquid_fertilizer"] = {
@@ -66,7 +69,7 @@ return {
 		close = false,
 		description = "Basicamente água com nutrientes, o mais barato.",
 		client = {
-			image = "liquid_fertilizer.png",
+			image = "nui://mri_Qbox/images/items/liquid_fertilizer.png",
 		},
 	},
 	["weed_lemonhaze_seed"] = {
@@ -75,6 +78,9 @@ return {
 		stack = true,
 		close = true,
 		description = "Plante preguiça.",
+		client = {
+			image = "nui://mri_Qbox/images/items/weed_lemonhaze_seed.png",
+		},
 	},
 	["weed_lemonhaze"] = {
 		label = "Maconha",
@@ -82,6 +88,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Um verdinho daquele que o Gordela gosta...",
+		client = {
+			image = "nui://mri_Qbox/images/items/weed_lemonhaze.png",
+		},
 	},
 	["coca_seed"] = {
 		label = "Semente de Coca",
@@ -89,6 +98,9 @@ return {
 		stack = true,
 		close = true,
 		description = "Plante ansiedade.",
+		client = {
+			image = "nui://mri_Qbox/images/items/coca_seed.png",
+		},
 	},
 	["coca"] = {
 		label = "Cocaína",
@@ -96,6 +108,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Dizem que dá pra mastigar isso...",
+		client = {
+			image = "nui://mri_Qbox/images/items/coca.png",
+		},
 	},
 	["weed_processing_table"] = {
 		label = "Mesa de Produção",
@@ -104,7 +119,7 @@ return {
 		close = true,
 		description = "Fazer as dolinhas.",
 		client = {
-			image = "weed_processing_table.png",
+			image = "nui://mri_Qbox/images/items/weed_processing_table.png",
 		},
 	},
 	["cocaine_processing_table"] = {
@@ -114,7 +129,7 @@ return {
 		close = true,
 		description = "Encher os ziplocks.",
 		client = {
-			image = "cocaine_processing_table.png",
+			image = "nui://mri_Qbox/images/items/cocaine_processing_table.png",
 		},
 	},
 	["weed_brick"] = {
@@ -123,6 +138,9 @@ return {
 		stack = true,
 		close = true,
 		description = "Tijolo de maconha de 1 kg para vender para clientes grandes.",
+		client = {
+			image = "nui://mri_Qbox/images/items/weed_brick.png",
+		},
 	},
 	["meth"] = {
 		label = "Metanfetamina",
@@ -144,6 +162,9 @@ return {
 		stack = true,
 		close = true,
 		description = "Para ficar feliz mais rápido",
+		client = {
+			image = "nui://mri_Qbox/images/items/xtcbaggy.png",
+		},
 	},
 	["weedbaggy"] = {
 		label = "Saco de Maconha",
@@ -169,7 +190,7 @@ return {
 		close = true,
 		description = "Pacote pesado de cocaína, usado principalmente para transações e ocupa muito espaço",
 		client = {
-			image = "coke_brick.png",
+			image = "nui://mri_Qbox/images/items/coke_brick.png",
 		},
 	},
 	["oxy"] = {
@@ -179,7 +200,7 @@ return {
 		close = true,
 		description = "O rótulo foi arrancado",
 		client = {
-			image = "oxy.png",
+			image = "nui://mri_Qbox/images/items/oxy.png",
 		},
 	},
 	["joint"] = {
@@ -189,7 +210,7 @@ return {
 		close = true,
 		description = "Sidney ficaria muito orgulhoso de você",
 		client = {
-			image = "joint.png",
+			image = "nui://mri_Qbox/images/items/joint.png",
 		},
 	},
 -- roubos
@@ -200,7 +221,7 @@ return {
 		close = true,
 		description = "Corrente de ouro 10 quilates.",
 		client = {
-			image = "10kgoldchain.png",
+			image = "nui://mri_Qbox/images/items/10kgoldchain.png",
 		},
 	},
 	["rolex"] = {
@@ -210,7 +231,7 @@ return {
 		close = true,
 		description = "Um relógio de ouro parece ser o jackpot para mim!",
 		client = {
-			image = "rolex.png",
+			image = "nui://mri_Qbox/images/items/rolex.png",
 		},
 	},
 	["goldbar"] = {
@@ -220,7 +241,7 @@ return {
 		close = true,
 		description = "Parece bem caro para mim",
 		client = {
-			image = "goldbar.png",
+			image = "nui://mri_Qbox/images/items/goldbar.png",
 		},
 	},
 	["goldchain"] = {
@@ -230,7 +251,7 @@ return {
 		close = true,
 		description = "Uma corrente de ouro parece ser o jackpot para mim!",
 		client = {
-			image = "goldchain.png",
+			image = "nui://mri_Qbox/images/items/goldchain.png",
 		},
 	},
 	["diamond_ring"] = {
@@ -240,7 +261,7 @@ return {
 		close = true,
 		description = "Um anel de diamante parece ser o jackpot para mim!",
 		client = {
-			image = "diamond_ring.png",
+			image = "nui://mri_Qbox/images/items/diamond_ring.png",
 		},
 	},
 -- roubo a lojinha
@@ -251,7 +272,7 @@ return {
 		close = false,
 		description = "Às vezes útil para lembrar de algo :)",
 		client = {
-			image = "stickynote.png",
+			image = "nui://mri_Qbox/images/items/stickynote.png",
 		},
 	},
 -- roubos casas
@@ -272,7 +293,7 @@ return {
 		close = false,
 		description = "Muito útil para aparafusar... parafusos...",
 		client = {
-			image = "screwdriverset.png",
+			image = "nui://mri_Qbox/images/items/screwdriverset.png",
 		},
 	},
 	["microwave"] = {
@@ -281,6 +302,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Micro-ondas",
+		client = {
+			image = "nui://mri_Qbox/images/items/microwave.png",
+		},
 	},
 	["small_tv"] = {
 		label = "TV Pequena",
@@ -288,6 +312,9 @@ return {
 		stack = false,
 		close = true,
 		description = "TV",
+		client = {
+			image = "nui://mri_Qbox/images/items/small_tv.png",
+		},
 	},
 	["toaster"] = {
 		label = "Torradeira",
@@ -295,6 +322,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Torrada",
+		client = {
+			image = "nui://mri_Qbox/images/items/toaster.png",
+		},
 	},
 -- roubo a banco
 	["electronickit"] = {
@@ -304,7 +334,7 @@ return {
 		close = true,
 		description = "Se você sempre quis construir um robô, talvez possa começar por aqui. Quem sabe você se torne o novo Elon Musk?",
 		client = {
-			image = "electronickit.png",
+			image = "nui://mri_Qbox/images/items/electronickit.png",
 		},
 	},
 	["drill"] = {
@@ -314,7 +344,7 @@ return {
 		close = false,
 		description = "A verdadeira...",
 		client = {
-			image = "drill.png",
+			image = "nui://mri_Qbox/images/items/drill.png",
 		},
 	},
 	["bag"] = {
@@ -324,7 +354,7 @@ return {
 		close = false,
 		description = "Uma bolsa bem grande para carregar todo tipo de objeto",
 		client = {
-			image = "bag.png",
+			image = "nui://mri_Qbox/images/items/bag.png",
 		},
 	},
 	["thermite"] = {
@@ -344,7 +374,7 @@ return {
 		close = true,
 		description = "Um cartão de segurança... Me pergunto para o que serve",
 		client = {
-			image = "security_card_01.png",
+			image = "nui://mri_Qbox/images/items/security_card_01.png",
 		},
 	},
 	["security_card_02"] = {
@@ -354,7 +384,7 @@ return {
 		close = true,
 		description = "Um cartão de segurança... Me pergunto para o que serve",
 		client = {
-			image = "security_card_02.png",
+			image = "nui://mri_Qbox/images/items/security_card_02.png",
 		},
 	},
 	["cryptostick"] = {
@@ -364,7 +394,7 @@ return {
 		close = true,
 		description = "Por que alguém compraria dinheiro que não existe... Quantos conteria..?",
 		client = {
-			image = "cryptostick.png",
+			image = "nui://mri_Qbox/images/items/cryptostick.png",
 		},
 	},
 	["trojan_usb"] = {
@@ -396,13 +426,14 @@ return {
 		close = true,
 		description = "Bom para comer.",
 		client = {
-			image = "tosti.png",
+			image = "nui://mri_Qbox/images/items/tosti.png",
 		},
 	},
 	["cola"] = {
 		label = "Cola",
 		weight = 350,
 		client = {
+			image = "nui://mri_Qbox/images/items/cola.png",
 			status = { thirst = 200000 },
 			anim = { dict = "mp_player_intdrink", clip = "loop_bottle" },
 			prop = { model = "prop_ecola_can", pos = vec3(0.01, 0.01, 0.06), rot = vec3(5.0, 5.0, -180.5) },
@@ -441,7 +472,7 @@ return {
 		degrade = 120, -- Dura 3 dias (In Game) 1 dia são 40 mins lmao
 		description = "Apenas uma garrafa de água",
 		client = {
-			image = "water_bottle.png",
+			image = "nui://mri_Qbox/images/items/water_bottle.png",
 		}
 	},
 	["empty_water_bottle"] = {
@@ -449,6 +480,9 @@ return {
 		weight = 10,
 		stack = true,
 		description = "Garrafa de Água vazia",
+		client = {
+			image = "nui://mri_Qbox/images/items/empty_water_bottle.png",
+		},
 	},
 	["water_contaminat"] = {
 		label = "Água Contaminada",
@@ -480,7 +514,7 @@ return {
 		close = true,
 		description = "Nada como uma boa cerveja gelada!",
 		client = {
-			image = "beer.png",
+			image = "nui://mri_Qbox/images/items/beer.png",
 		},
 	},
 	["sandwich"] = {
@@ -490,7 +524,7 @@ return {
 		close = true,
 		description = "Bom pão para o seu estômago",
 		client = {
-			image = "sandwich.png",
+			image = "nui://mri_Qbox/images/items/sandwich.png",
 		},
 	},
 	["vodka"] = {
@@ -500,7 +534,7 @@ return {
 		close = true,
 		description = "Para todos os sedentos por aí",
 		client = {
-			image = "vodka.png",
+			image = "nui://mri_Qbox/images/items/vodka.png",
 		},
 	},
 	["coffee"] = {
@@ -510,7 +544,7 @@ return {
 		close = true,
 		description = "Aumenta 4 de cafeína",
 		client = {
-			image = "coffee.png",
+			image = "nui://mri_Qbox/images/items/coffee.png",
 		},
 	},
 -- equipáveis
@@ -540,7 +574,7 @@ return {
 		close = false,
 		description = "Um cartão contendo todas as suas informações para se identificar.",
 		client = {
-			image = "id_card.png",
+			image = "nui://mri_Qbox/images/items/id_card.png",
 		},
 	},
 	["lawyerpass"] = {
@@ -550,7 +584,7 @@ return {
 		close = false,
 		description = "Passe exclusivo para advogados para mostrar que podem representar um suspeito",
 		client = {
-			image = "lawyerpass.png",
+			image = "nui://mri_Qbox/images/items/lawyerpass.png",
 		},
 	},
 	["weaponlicense"] = {
@@ -570,7 +604,7 @@ return {
 		close = false,
 		description = "Permissão para mostrar que você pode dirigir um veículo",
 		client = {
-			image = "driver_license.png",
+			image = "nui://mri_Qbox/images/items/driver_license.png",
 		},
 	},
 -- eletrônicos
@@ -581,8 +615,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "phone_black.png" },
+		client = { image = "nui://mri_Qbox/images/items/phone_black.png" },
 		server = { export = "sd-phone.usePhone_black" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_black.png",
+		},
 	},
 	["phone_blue"] = {
 		label = "Celular Azul",
@@ -590,8 +627,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "phone_blue.png" },
+		client = { image = "nui://mri_Qbox/images/items/phone_blue.png" },
 		server = { export = "sd-phone.usePhone_blue" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_blue.png",
+		},
 	},
 	["phone_green"] = {
 		label = "Celular Verde",
@@ -599,8 +639,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "phone_green.png" },
+		client = { image = "nui://mri_Qbox/images/items/phone_green.png" },
 		server = { export = "sd-phone.usePhone_green" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_green.png",
+		},
 	},
 	["phone_orange"] = {
 		label = "Celular Laranja",
@@ -608,8 +651,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "phone_orange.png" },
+		client = { image = "nui://mri_Qbox/images/items/phone_orange.png" },
 		server = { export = "sd-phone.usePhone_orange" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_orange.png",
+		},
 	},
 	["phone_pink"] = {
 		label = "Celular Rosa",
@@ -617,8 +663,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "phone_pink.png" },
+		client = { image = "nui://mri_Qbox/images/items/phone_pink.png" },
 		server = { export = "sd-phone.usePhone_pink" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_pink.png",
+		},
 	},
 	["phone_purple"] = {
 		label = "Celular Roxo",
@@ -626,8 +675,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "phone_purple.png" },
+		client = { image = "nui://mri_Qbox/images/items/phone_purple.png" },
 		server = { export = "sd-phone.usePhone_purple" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_purple.png",
+		},
 	},
 	["phone_red"] = {
 		label = "Celular Vermelho",
@@ -635,8 +687,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "phone_red.png" },
+		client = { image = "nui://mri_Qbox/images/items/phone_red.png" },
 		server = { export = "sd-phone.usePhone_red" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_red.png",
+		},
 	},
 	["phone_yellow"] = {
 		label = "Celular Amarelo",
@@ -644,8 +699,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "phone_yellow.png" },
+		client = { image = "nui://mri_Qbox/images/items/phone_yellow.png" },
 		server = { export = "sd-phone.usePhone_yellow" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_yellow.png",
+		},
 	},
 	["tablet_black"] = {
 		label = "Tablet Preto",
@@ -653,8 +711,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "tablet_black.png" },
+		client = { image = "nui://mri_Qbox/images/items/tablet_black.png" },
 		server = { export = "sd-tablet.useTablet_black" },
+		client = {
+			image = "nui://mri_Qbox/images/items/tablet_black.png",
+		},
 	},
 	["tablet_blue"] = {
 		label = "Tablet Azul",
@@ -662,8 +723,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "tablet_blue.png" },
+		client = { image = "nui://mri_Qbox/images/items/tablet_blue.png" },
 		server = { export = "sd-tablet.useTablet_blue" },
+		client = {
+			image = "nui://mri_Qbox/images/items/tablet_blue.png",
+		},
 	},
 	["tablet_green"] = {
 		label = "Tablet Verde",
@@ -671,8 +735,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "tablet_green.png" },
+		client = { image = "nui://mri_Qbox/images/items/tablet_green.png" },
 		server = { export = "sd-tablet.useTablet_green" },
+		client = {
+			image = "nui://mri_Qbox/images/items/tablet_green.png",
+		},
 	},
 	["tablet_orange"] = {
 		label = "Tablet Laranja",
@@ -680,8 +747,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "tablet_orange.png" },
+		client = { image = "nui://mri_Qbox/images/items/tablet_orange.png" },
 		server = { export = "sd-tablet.useTablet_orange" },
+		client = {
+			image = "nui://mri_Qbox/images/items/tablet_orange.png",
+		},
 	},
 	["tablet_pink"] = {
 		label = "Tablet Rosa",
@@ -689,8 +759,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "tablet_pink.png" },
+		client = { image = "nui://mri_Qbox/images/items/tablet_pink.png" },
 		server = { export = "sd-tablet.useTablet_pink" },
+		client = {
+			image = "nui://mri_Qbox/images/items/tablet_pink.png",
+		},
 	},
 	["tablet_purple"] = {
 		label = "Tablet Roxo",
@@ -698,8 +771,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "tablet_purple.png" },
+		client = { image = "nui://mri_Qbox/images/items/tablet_purple.png" },
 		server = { export = "sd-tablet.useTablet_purple" },
+		client = {
+			image = "nui://mri_Qbox/images/items/tablet_purple.png",
+		},
 	},
 	["tablet_red"] = {
 		label = "Tablet Vermelho",
@@ -707,8 +783,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "tablet_red.png" },
+		client = { image = "nui://mri_Qbox/images/items/tablet_red.png" },
 		server = { export = "sd-tablet.useTablet_red" },
+		client = {
+			image = "nui://mri_Qbox/images/items/tablet_red.png",
+		},
 	},
 	["tablet_yellow"] = {
 		label = "Tablet Amarelo",
@@ -716,8 +795,11 @@ return {
 		stack = false,
 		consume = 0,
 		close = true,
-		client = { image = "tablet_yellow.png" },
+		client = { image = "nui://mri_Qbox/images/items/tablet_yellow.png" },
 		server = { export = "sd-tablet.useTablet_yellow" },
+		client = {
+			image = "nui://mri_Qbox/images/items/tablet_yellow.png",
+		},
 	},
 	["radio"] = {
 		label = "Rádio",
@@ -731,6 +813,9 @@ return {
 		stack = false,
 		close = false,
 		description = "Precisando de uma carga?",
+		client = {
+			image = "nui://mri_Qbox/images/items/radiocell.png",
+		},
 	},
 	["laptop"] = {
 		label = "Laptop",
@@ -739,7 +824,7 @@ return {
 		close = true,
 		description = "Laptop caro",
 		client = {
-			image = "laptop.png",
+			image = "nui://mri_Qbox/images/items/laptop.png",
 		},
 	},
 	["printed_document"] = {
@@ -749,8 +834,11 @@ return {
 		close = true,
 		consume = 0,
 		description = "Uma folha que saiu da impressora.",
-		client = { image = "printed_document.png" },
+		client = { image = "nui://mri_Qbox/images/items/printed_document.png" },
 		server = { export = "sd-computers.usePrinted_document" },
+		client = {
+			image = "nui://mri_Qbox/images/items/printed_document.png",
+		},
 	},
 	["speaker"] = {
 		label = "Caixa de Som",
@@ -758,6 +846,9 @@ return {
 		stack = true,
 		close = true,
 		description = "Põe um som pra tocar DJ!",
+		client = {
+			image = "nui://mri_Qbox/images/items/speaker.png",
+		},
 	},
 -- materiais
 	["glass"] = {
@@ -766,6 +857,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Reciclável",
+		client = {
+			image = "nui://mri_Qbox/images/items/glass.png",
+		},
 	},
 	["plastic"] = {
 		label = "Plástico",
@@ -773,6 +867,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Reciclável",
+		client = {
+			image = "nui://mri_Qbox/images/items/plastic.png",
+		},
 	},
 	["rubber"] = {
 		label = "Borracha",
@@ -780,6 +877,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Reciclável",
+		client = {
+			image = "nui://mri_Qbox/images/items/rubber.png",
+		},
 	},
 	["metalscrap"] = {
 		label = "Sucata de Metal",
@@ -787,6 +887,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Você provavelmente pode fazer algo legal com isso.",
+		client = {
+			image = "nui://mri_Qbox/images/items/metalscrap.png",
+		},
 	},
 	["copper"] = {
 		label = "Cobre",
@@ -794,6 +897,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Belo pedaço de metal que você provavelmente pode usar para algo",
+		client = {
+			image = "nui://mri_Qbox/images/items/copper.png",
+		},
 	},
 	["iron"] = {
 		label = "Ferro",
@@ -801,6 +907,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Peça útil de metal que você provavelmente pode usar para algo",
+		client = {
+			image = "nui://mri_Qbox/images/items/iron.png",
+		},
 	},
 	["steel"] = {
 		label = "Aço",
@@ -808,6 +917,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Bela peça de metal que você provavelmente pode usar para algo",
+		client = {
+			image = "nui://mri_Qbox/images/items/steel.png",
+		},
 	},
 	["aluminum"] = {
 		label = "Alumínio",
@@ -815,6 +927,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Belas peças de metal que você provavelmente pode usar para algo",
+		client = {
+			image = "nui://mri_Qbox/images/items/aluminum.png",
+		},
 	},
 	["wood"] = {
 		label = "Madeira",
@@ -822,6 +937,9 @@ return {
 		stack = true,
 		close = true,
 		description = "Belo pedaço de madeira para você fazer algo",
+		client = {
+			image = "nui://mri_Qbox/images/items/wood.png",
+		},
 	},
 -- diversos
 	["money"] = {
@@ -833,6 +951,9 @@ return {
 	["clothing"] = {
 		label = "Roupas",
 		consume = 0,
+		client = {
+			image = "nui://mri_Qbox/images/items/clothing.png",
+		},
 	},
 	["paperbag"] = {
 		label = "Saco de papel",
@@ -862,12 +983,18 @@ return {
 		server = {
 			export = "randol_notes.notepad",
 		},
+		client = {
+			image = "nui://mri_Qbox/images/items/notepad.png",
+		},
 	},
 	["tornnote"] = {
 		label = "Anotação",
 		weight = 0,
 		stack = false,
 		close = false,
+		client = {
+			image = "nui://mri_Qbox/images/items/tornnote.png",
+		},
 	},
 	["binoculars"] = {
 		label = "Binóculos",
@@ -876,7 +1003,7 @@ return {
 		close = true,
 		description = "Furtivos...",
 		client = {
-			image = "binoculars.png",
+			image = "nui://mri_Qbox/images/items/binoculars.png",
 		},
 	},
 	["firework1"] = {
@@ -886,7 +1013,7 @@ return {
 		close = true,
 		description = "Fogos de artifício",
 		client = {
-			image = "firework1.png",
+			image = "nui://mri_Qbox/images/items/firework1.png",
 		},
 	},
 	["firework2"] = {
@@ -896,7 +1023,7 @@ return {
 		close = true,
 		description = "Fogos de artifício",
 		client = {
-			image = "firework2.png",
+			image = "nui://mri_Qbox/images/items/firework2.png",
 		},
 	},
 	["firework3"] = {
@@ -906,7 +1033,7 @@ return {
 		close = true,
 		description = "Fogos de artifício",
 		client = {
-			image = "firework3.png",
+			image = "nui://mri_Qbox/images/items/firework3.png",
 		},
 	},
 	["firework4"] = {
@@ -916,7 +1043,7 @@ return {
 		close = true,
 		description = "Fireworks",
 		client = {
-			image = "firework4.png",
+			image = "nui://mri_Qbox/images/items/firework4.png",
 		},
 	},
 	["walkstick"] = {
@@ -926,7 +1053,7 @@ return {
 		close = true,
 		description = "Bengala para todas as vovós por aí... HAHA",
 		client = {
-			image = "walkstick.png",
+			image = "nui://mri_Qbox/images/items/walkstick.png",
 		},
 	},
 	["lighter"] = {
@@ -936,7 +1063,7 @@ return {
 		close = true,
 		description = "Na véspera de Ano Novo, um bom fogo para ficar ao lado",
 		client = {
-			image = "lighter.png",
+			image = "nui://mri_Qbox/images/items/lighter.png",
 		},
 	},
 	["tablet"] = {
@@ -946,7 +1073,7 @@ return {
 		close = true,
 		description = "Tablet caro",
 		client = {
-			image = "tablet.png",
+			image = "nui://mri_Qbox/images/items/tablet.png",
 		},
 	},
 	["ghostcam"] = {
@@ -1016,6 +1143,9 @@ return {
 		stack = true,
 		close = true,
 		description = "É novato em nosso servidor? Leia nosso guia!",
+		client = {
+			image = "nui://mri_Qbox/images/items/guide.png",
+		},
 	},
 	["rope"] = {
 		label = "Corda",
@@ -1023,6 +1153,9 @@ return {
 		stack = true,
 		close = true,
 		description = nil,
+		client = {
+			image = "nui://mri_Qbox/images/items/rope.png",
+		},
 	},
 	["casinochips"] = {
 		label = "Fichas de Cassino",
@@ -1030,6 +1163,9 @@ return {
 		stack = true,
 		close = false,
 		description = "Fichas para apostas em cassinos.",
+		client = {
+			image = "nui://mri_Qbox/images/items/casinochips.png",
+		},
 	},
 -- polícia
 	["police_stormram"] = {
@@ -1039,7 +1175,7 @@ return {
 		close = true,
 		description = "Uma ferramenta legal para arrombar portas",
 		client = {
-			image = "police_stormram.png",
+			image = "nui://mri_Qbox/images/items/police_stormram.png",
 		},
 	},
 	-- ND_Police
@@ -1049,6 +1185,7 @@ return {
 		stack = false,
 		consume = 0,
 		client = {
+			image = "nui://mri_Qbox/images/items/shield.png",
 			export = "ND_Police.useShield",
 			add = function(total)
 				if total > 0 then
@@ -1070,6 +1207,7 @@ return {
 		label = "Fita de Espinho",
 		weight = 500,
 		client = {
+			image = "nui://mri_Qbox/images/items/spikestrip.png",
 			export = "ND_Police.deploySpikestrip",
 		},
 	},
@@ -1077,6 +1215,7 @@ return {
 		label = "Algemas",
 		weight = 150,
 		client = {
+			image = "nui://mri_Qbox/images/items/cuffs.png",
 			export = "ND_Police.cuff",
 		},
 	},
@@ -1084,6 +1223,7 @@ return {
 		label = "Abraçadeiras de Nylon",
 		weight = 10,
 		client = {
+			image = "nui://mri_Qbox/images/items/zipties.png",
 			export = "ND_Police.ziptie",
 		},
 	},
@@ -1095,6 +1235,7 @@ return {
 		stack = true,
 		close = true,
 		client = {
+			image = "nui://mri_Qbox/images/items/tools.png",
 			export = "ND_Core.hotwire",
 			event = "ND_Police:unziptie",
 		},
@@ -1103,6 +1244,7 @@ return {
 		label = "Chave de Algema",
 		weight = 10,
 		client = {
+			image = "nui://mri_Qbox/images/items/handcuffkey.png",
 			export = "ND_Police.uncuff",
 		},
 	},
@@ -1119,13 +1261,19 @@ return {
 		weight = 100,
 		stack = false,
 		close = true,
-		description = "Acorda até defunto."
+		description = "Acorda até defunto.",
+		client = {
+			image = "nui://mri_Qbox/images/items/adrenaline.png",
+		},
 	},
 	["medicalbag"] = {
 		label = "Bolsa de Primeiros Socorros",
 		weight = 220,
 		stack = true,
 		description = "Um kit médico abrangente para tratar ferimentos e doenças.",
+		client = {
+			image = "nui://mri_Qbox/images/items/medicalbag.png",
+		},
 	},
 	["bandage"] = {
 		label = "Bandagem",
@@ -1138,47 +1286,71 @@ return {
 		weight = 10,
 		stack = true,
 		description = "Analgésico que mascara a dor temporariamente, não trata o ferimento.",
+		client = {
+			image = "nui://mri_Qbox/images/items/analgesic.png",
+		},
 	},
 	["defibrillator"] = {
 		label = "Desfibrilador",
 		weight = 100,
 		stack = true,
 		description = "Usado para reviver pacientes.",
+		client = {
+			image = "nui://mri_Qbox/images/items/defibrillator.png",
+		},
 	},
 	["tweezers"] = {
 		label = "Pinças",
 		weight = 100,
 		stack = true,
 		description = "Pinças de precisão para remover objetos estranhos, como balas, de ferimentos com segurança.",
+		client = {
+			image = "nui://mri_Qbox/images/items/tweezers.png",
+		},
 	},
 	["burncream"] = {
 		label = "Creme para Queimaduras",
 		weight = 100,
 		stack = true,
 		description = "Creme especializado para tratar e aliviar queimaduras leves e irritações na pele.",
+		client = {
+			image = "nui://mri_Qbox/images/items/burncream.png",
+		},
 	},
 	["suturekit"] = {
 		label = "Kit de Sutura",
 		weight = 100,
 		stack = true,
 		description = "Um kit contendo ferramentas cirúrgicas e materiais para suturar e fechar ferimentos.",
+		client = {
+			image = "nui://mri_Qbox/images/items/suturekit.png",
+		},
 	},
 	["icepack"] = {
 		label = "Pacote de Gelo",
 		weight = 200,
 		stack = true,
 		description = "Um pacote de gelo usado para reduzir o inchaço e fornecer alívio da dor e inflamação.",
+		client = {
+			image = "nui://mri_Qbox/images/items/icepack.png",
+		},
 	},
 	["stretcher"] = {
 		label = "Maca",
 		weight = 200,
 		stack = true,
 		description = "Um maca usada para mover pacientes que precisam de cuidados médicos.",
+		client = {
+			image = "nui://mri_Qbox/images/items/stretcher.png",
+		},
 	},
 	["emstablet"] = {
 		label = "Tablet de EMS",
 		weight = 200,
 		stack = true,
+		client = {
+			image = "nui://mri_Qbox/images/items/emstablet.png",
+		},
 	},
 	["tourniquet"] = {
 		label = "Torniquete",
@@ -1224,50 +1396,83 @@ return {
 		weight = 200,
 		allowArmed = true,
 		stack = false,
+		client = {
+			image = "nui://mri_Qbox/images/items/animal_tracker.png",
+		},
 	},
 	["campfire"] = {
 		label = "Fogueira",
 		weight = 200,
 		allowArmed = true,
 		stack = false,
+		client = {
+			image = "nui://mri_Qbox/images/items/campfire.png",
+		},
 	},
 	["huntingbait"] = {
 		label = "Isca de Caça",
 		weight = 100,
 		allowArmed = true,
+		client = {
+			image = "nui://mri_Qbox/images/items/huntingbait.png",
+		},
 	},
 	["cooked_meat"] = {
 		label = "Carne Cozida",
 		weight = 200,
+		client = {
+			image = "nui://mri_Qbox/images/items/cooked_meat.png",
+		},
 	},
 	["raw_meat"] = {
 		label = "Carne Crua",
 		weight = 200,
+		client = {
+			image = "nui://mri_Qbox/images/items/raw_meat.png",
+		},
 	},
 	["skin_deer_ruined"] = {
 		label = "Pele de Veado Rasgada",
 		weight = 200,
 		stack = false,
+		client = {
+			image = "nui://mri_Qbox/images/items/skin_deer_ruined.png",
+		},
 	},
 	["skin_deer_low"] = {
 		label = "Pele de Veado Desgastada",
 		weight = 200,
+		client = {
+			image = "nui://mri_Qbox/images/items/skin_deer_low.png",
+		},
 	},
 	["skin_deer_medium"] = {
 		label = "Pele de Veado Macia",
 		weight = 200,
+		client = {
+			image = "nui://mri_Qbox/images/items/skin_deer_medium.png",
+		},
 	},
 	["skin_deer_good"] = {
 		label = "Pele de Veado de Qualidade",
 		weight = 200,
+		client = {
+			image = "nui://mri_Qbox/images/items/skin_deer_good.png",
+		},
 	},
 	["skin_deer_perfect"] = {
 		label = "Pele de Veado Impecável",
 		weight = 200,
+		client = {
+			image = "nui://mri_Qbox/images/items/skin_deer_perfect.png",
+		},
 	},
 	["deer_horn"] = {
 		label = "Chifre de Veado",
 		weight = 1000,
+		client = {
+			image = "nui://mri_Qbox/images/items/deer_horn.png",
+		},
 	},
 -- mochilas
 	["backpack1"] = {
@@ -1276,6 +1481,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Uma mochila estilosa",
+		client = {
+			image = "nui://mri_Qbox/images/items/backpack1.png",
+		},
 	},
 	["backpack2"] = {
 		label = "Mochila 2",
@@ -1283,6 +1491,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Uma mochila estilosa",
+		client = {
+			image = "nui://mri_Qbox/images/items/backpack2.png",
+		},
 	},
 	["duffle1"] = {
 		label = "Bolsa de Viagem",
@@ -1290,6 +1501,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Uma bolsa de viagem estilosa",
+		client = {
+			image = "nui://mri_Qbox/images/items/duffle1.png",
+		},
 	},
 -- cdn-fuel
 	["syphoningkit"] = {
@@ -1299,7 +1513,7 @@ return {
 		close = false,
 		description = "Um kit feito para sifonar gasolina de veículos.",
 		client = {
-			image = "syphoningkit.png",
+			image = "nui://mri_Qbox/images/items/syphoningkit.png",
 		},
 	},
 	["jerrycan"] = {
@@ -1309,7 +1523,7 @@ return {
 		close = false,
 		description = "Uma lata Jerry feita para armazenar gasolina.",
 		client = {
-			image = "jerrycan.png",
+			image = "nui://mri_Qbox/images/items/jerrycan.png",
 		},
 	},
 -- jim_mining
@@ -1320,7 +1534,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "silver_earring.png",
+			image = "nui://mri_Qbox/images/items/silver_earring.png",
 		},
 	},
 	["mininglaser"] = {
@@ -1330,7 +1544,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "mininglaser.png",
+			image = "nui://mri_Qbox/images/items/mininglaser.png",
 		},
 	},
 	["stone"] = {
@@ -1340,7 +1554,7 @@ return {
 		close = false,
 		description = "Pedra woo",
 		client = {
-			image = "stone.png",
+			image = "nui://mri_Qbox/images/items/stone.png",
 		},
 	},
 	["diamond_necklace"] = {
@@ -1350,7 +1564,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "diamond_necklace.png",
+			image = "nui://mri_Qbox/images/items/diamond_necklace.png",
 		},
 	},
 	["drillbit"] = {
@@ -1360,7 +1574,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "drillbit.png",
+			image = "nui://mri_Qbox/images/items/drillbit.png",
 		},
 	},
 	["silveringot"] = {
@@ -1370,7 +1584,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "silveringot.png",
+			image = "nui://mri_Qbox/images/items/silveringot.png",
 		},
 	},
 	["emerald_ring"] = {
@@ -1380,7 +1594,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "emerald_ring.png",
+			image = "nui://mri_Qbox/images/items/emerald_ring.png",
 		},
 	},
 	["emerald_necklace_silver"] = {
@@ -1390,7 +1604,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "emerald_necklace_silver.png",
+			image = "nui://mri_Qbox/images/items/emerald_necklace_silver.png",
 		},
 	},
 	["ruby_ring_silver"] = {
@@ -1400,7 +1614,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "ruby_ring_silver.png",
+			image = "nui://mri_Qbox/images/items/ruby_ring_silver.png",
 		},
 	},
 	["sapphire_necklace_silver"] = {
@@ -1410,7 +1624,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "sapphire_necklace_silver.png",
+			image = "nui://mri_Qbox/images/items/sapphire_necklace_silver.png",
 		},
 	},
 	["emerald_earring_silver"] = {
@@ -1420,7 +1634,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "emerald_earring_silver.png",
+			image = "nui://mri_Qbox/images/items/emerald_earring_silver.png",
 		},
 	},
 	["ruby"] = {
@@ -1430,7 +1644,7 @@ return {
 		close = false,
 		description = "Um Rubi que brilha",
 		client = {
-			image = "ruby.png",
+			image = "nui://mri_Qbox/images/items/ruby.png",
 		},
 	},
 	["ruby_ring"] = {
@@ -1440,7 +1654,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "ruby_ring.png",
+			image = "nui://mri_Qbox/images/items/ruby_ring.png",
 		},
 	},
 	["miningdrill"] = {
@@ -1450,7 +1664,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "miningdrill.png",
+			image = "nui://mri_Qbox/images/items/miningdrill.png",
 		},
 	},
 	["emerald"] = {
@@ -1460,7 +1674,7 @@ return {
 		close = false,
 		description = "Uma Esmeralda que brilha",
 		client = {
-			image = "emerald.png",
+			image = "nui://mri_Qbox/images/items/emerald.png",
 		},
 	},
 	["sapphire_earring_silver"] = {
@@ -1470,7 +1684,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "sapphire_earring_silver.png",
+			image = "nui://mri_Qbox/images/items/sapphire_earring_silver.png",
 		},
 	},
 	["ruby_necklace_silver"] = {
@@ -1480,7 +1694,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "ruby_necklace_silver.png",
+			image = "nui://mri_Qbox/images/items/ruby_necklace_silver.png",
 		},
 	},
 	["uncut_sapphire"] = {
@@ -1490,7 +1704,7 @@ return {
 		close = false,
 		description = "Uma Safira bruta",
 		client = {
-			image = "uncut_sapphire.png",
+			image = "nui://mri_Qbox/images/items/uncut_sapphire.png",
 		},
 	},
 	["can"] = {
@@ -1500,7 +1714,7 @@ return {
 		close = false,
 		description = "Uma lata vazia, boa para reciclagem",
 		client = {
-			image = "can.png",
+			image = "nui://mri_Qbox/images/items/can.png",
 		},
 	},
 	["ruby_earring_silver"] = {
@@ -1510,7 +1724,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "ruby_earring_silver.png",
+			image = "nui://mri_Qbox/images/items/ruby_earring_silver.png",
 		},
 	},
 	["uncut_ruby"] = {
@@ -1520,7 +1734,7 @@ return {
 		close = false,
 		description = "Um Rubi bruto",
 		client = {
-			image = "uncut_ruby.png",
+			image = "nui://mri_Qbox/images/items/uncut_ruby.png",
 		},
 	},
 	["ruby_earring"] = {
@@ -1530,7 +1744,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "ruby_earring.png",
+			image = "nui://mri_Qbox/images/items/ruby_earring.png",
 		},
 	},
 	["goldpan"] = {
@@ -1540,7 +1754,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "goldpan.png",
+			image = "nui://mri_Qbox/images/items/goldpan.png",
 		},
 	},
 	["emerald_ring_silver"] = {
@@ -1550,7 +1764,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "emerald_ring_silver.png",
+			image = "nui://mri_Qbox/images/items/emerald_ring_silver.png",
 		},
 	},
 	["ruby_necklace"] = {
@@ -1560,7 +1774,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "ruby_necklace.png",
+			image = "nui://mri_Qbox/images/items/ruby_necklace.png",
 		},
 	},
 	["diamond_earring_silver"] = {
@@ -1570,7 +1784,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "diamond_earring_silver.png",
+			image = "nui://mri_Qbox/images/items/diamond_earring_silver.png",
 		},
 	},
 	["diamond_necklace_silver"] = {
@@ -1580,7 +1794,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "diamond_necklace_silver.png",
+			image = "nui://mri_Qbox/images/items/diamond_necklace_silver.png",
 		},
 	},
 	["emerald_necklace"] = {
@@ -1590,7 +1804,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "emerald_necklace.png",
+			image = "nui://mri_Qbox/images/items/emerald_necklace.png",
 		},
 	},
 	["ironore"] = {
@@ -1600,7 +1814,7 @@ return {
 		close = false,
 		description = "Ferro, um minério base.",
 		client = {
-			image = "ironore.png",
+			image = "nui://mri_Qbox/images/items/ironore.png",
 		},
 	},
 	["sapphire_earring"] = {
@@ -1610,7 +1824,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "sapphire_earring.png",
+			image = "nui://mri_Qbox/images/items/sapphire_earring.png",
 		},
 	},
 	["pickaxe"] = {
@@ -1620,7 +1834,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "pickaxe.png",
+			image = "nui://mri_Qbox/images/items/pickaxe.png",
 		},
 	},
 	["diamond_earring"] = {
@@ -1630,7 +1844,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "diamond_earring.png",
+			image = "nui://mri_Qbox/images/items/diamond_earring.png",
 		},
 	},
 	["goldingot"] = {
@@ -1640,7 +1854,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "goldingot.png",
+			image = "nui://mri_Qbox/images/items/goldingot.png",
 		},
 	},
 	["goldearring"] = {
@@ -1650,7 +1864,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "gold_earring.png",
+			image = "nui://mri_Qbox/images/items/gold_earring.png",
 		},
 	},
 	["emerald_earring"] = {
@@ -1660,7 +1874,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "emerald_earring.png",
+			image = "nui://mri_Qbox/images/items/emerald_earring.png",
 		},
 	},
 	["carbon"] = {
@@ -1670,7 +1884,7 @@ return {
 		close = false,
 		description = "Carbono, um minério base.",
 		client = {
-			image = "carbon.png",
+			image = "nui://mri_Qbox/images/items/carbon.png",
 		},
 	},
 	["sapphire_necklace"] = {
@@ -1680,7 +1894,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "sapphire_necklace.png",
+			image = "nui://mri_Qbox/images/items/sapphire_necklace.png",
 		},
 	},
 	["bottle"] = {
@@ -1690,7 +1904,7 @@ return {
 		close = false,
 		description = "Uma garrafa de vidro",
 		client = {
-			image = "bottle.png",
+			image = "nui://mri_Qbox/images/items/bottle.png",
 		},
 	},
 	["uncut_diamond"] = {
@@ -1700,7 +1914,7 @@ return {
 		close = false,
 		description = "Um diamante bruto",
 		client = {
-			image = "uncut_diamond.png",
+			image = "nui://mri_Qbox/images/items/uncut_diamond.png",
 		},
 	},
 	["diamond"] = {
@@ -1710,7 +1924,7 @@ return {
 		close = true,
 		description = "Um diamante parece o jackpot para mim!",
 		client = {
-			image = "diamond.png",
+			image = "nui://mri_Qbox/images/items/diamond.png",
 		},
 	},
 	["goldore"] = {
@@ -1720,7 +1934,7 @@ return {
 		close = false,
 		description = "Minério de Ouro",
 		client = {
-			image = "goldore.png",
+			image = "nui://mri_Qbox/images/items/goldore.png",
 		},
 	},
 	["silver_ring"] = {
@@ -1730,7 +1944,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "silver_ring.png",
+			image = "nui://mri_Qbox/images/items/silver_ring.png",
 		},
 	},
 	["sapphire_ring_silver"] = {
@@ -1740,7 +1954,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "sapphire_ring_silver.png",
+			image = "nui://mri_Qbox/images/items/sapphire_ring_silver.png",
 		},
 	},
 	["sapphire_ring"] = {
@@ -1750,7 +1964,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "sapphire_ring.png",
+			image = "nui://mri_Qbox/images/items/sapphire_ring.png",
 		},
 	},
 	["gold_ring"] = {
@@ -1760,7 +1974,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "gold_ring.png",
+			image = "nui://mri_Qbox/images/items/gold_ring.png",
 		},
 	},
 	["silverore"] = {
@@ -1770,7 +1984,7 @@ return {
 		close = false,
 		description = "Minério de Prata",
 		client = {
-			image = "silverore.png",
+			image = "nui://mri_Qbox/images/items/silverore.png",
 		},
 	},
 	["uncut_emerald"] = {
@@ -1780,7 +1994,7 @@ return {
 		close = false,
 		description = "Uma esmeralda bruta",
 		client = {
-			image = "uncut_emerald.png",
+			image = "nui://mri_Qbox/images/items/uncut_emerald.png",
 		},
 	},
 	["silverchain"] = {
@@ -1790,7 +2004,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "silverchain.png",
+			image = "nui://mri_Qbox/images/items/silverchain.png",
 		},
 	},
 	["copperore"] = {
@@ -1800,7 +2014,7 @@ return {
 		close = false,
 		description = "Cobre, um minério base.",
 		client = {
-			image = "copperore.png",
+			image = "nui://mri_Qbox/images/items/copperore.png",
 		},
 	},
 	["sapphire"] = {
@@ -1810,7 +2024,7 @@ return {
 		close = false,
 		description = "Uma safira que brilha",
 		client = {
-			image = "sapphire.png",
+			image = "nui://mri_Qbox/images/items/sapphire.png",
 		},
 	},
 	["diamond_ring_silver"] = {
@@ -1820,7 +2034,7 @@ return {
 		close = false,
 		description = "",
 		client = {
-			image = "diamond_ring_silver.png",
+			image = "nui://mri_Qbox/images/items/diamond_ring_silver.png",
 		},
 	},
 -- chaves de veículos
@@ -1839,6 +2053,9 @@ return {
 				end
 			},
 		},
+		client = {
+			image = "nui://mri_Qbox/images/items/vehiclekey.png",
+		},
 	},
 	["keyring"] = {
 		label = "Molho de Chaves",
@@ -1846,7 +2063,7 @@ return {
 		weight = 10,
 		stack = false,
 		client = {
-			image = "keys.png",
+			image = "nui://mri_Qbox/images/items/keys.png",
 		},
 		buttons = {
 			{
@@ -1860,21 +2077,21 @@ return {
 	},
 -- pescador
 	-- lunar_fishing
-	["basic_rod"] = { label = "Vara de pesca", stack = false, weight = 250 },
-	["graphite_rod"] = { label = "Vara de grafite", stack = false, weight = 350 },
-	["titanium_rod"] = { label = "Vara de titânio", stack = false, weight = 450 },
-	["worms"] = { label = "Minhocas", weight = 10 },
-	["artificial_bait"] = { label = "Isca artificial", weight = 30 },
-	["anchovy"] = { label = "Anchova", weight = 20 },
-	["grouper"] = { label = "Garoupa", weight = 3500 },
-	["haddock"] = { label = "Haddock", weight = 500 },
-	["mahi_mahi"] = { label = "Dourado", weight = 3500 },
-	["piranha"] = { label = "Pirarucu", weight = 1500 },
-	["red_snapper"] = { label = "Pargo-vermelho", weight = 2500 },
-	["salmon"] = { label = "Salmão", weight = 1000 },
-	["shark"] = { label = "Tubarão", weight = 7500 },
-	["trout"] = { label = "Truta", weight = 750 },
-	["tuna"] = { label = "Atum", weight = 10000 },
+	["basic_rod"] = { label = "Vara de pesca", stack = false, weight = 250, client = { image = "nui://mri_Qbox/images/items/basic_rod.png" } },
+	["graphite_rod"] = { label = "Vara de grafite", stack = false, weight = 350, client = { image = "nui://mri_Qbox/images/items/graphite_rod.png" } },
+	["titanium_rod"] = { label = "Vara de titânio", stack = false, weight = 450, client = { image = "nui://mri_Qbox/images/items/titanium_rod.png" } },
+	["worms"] = { label = "Minhocas", weight = 10, client = { image = "nui://mri_Qbox/images/items/worms.png" } },
+	["artificial_bait"] = { label = "Isca artificial", weight = 30, client = { image = "nui://mri_Qbox/images/items/artificial_bait.png" } },
+	["anchovy"] = { label = "Anchova", weight = 20, client = { image = "nui://mri_Qbox/images/items/anchovy.png" } },
+	["grouper"] = { label = "Garoupa", weight = 3500, client = { image = "nui://mri_Qbox/images/items/grouper.png" } },
+	["haddock"] = { label = "Haddock", weight = 500, client = { image = "nui://mri_Qbox/images/items/haddock.png" } },
+	["mahi_mahi"] = { label = "Dourado", weight = 3500, client = { image = "nui://mri_Qbox/images/items/mahi_mahi.png" } },
+	["piranha"] = { label = "Pirarucu", weight = 1500, client = { image = "nui://mri_Qbox/images/items/piranha.png" } },
+	["red_snapper"] = { label = "Pargo-vermelho", weight = 2500, client = { image = "nui://mri_Qbox/images/items/red_snapper.png" } },
+	["salmon"] = { label = "Salmão", weight = 1000, client = { image = "nui://mri_Qbox/images/items/salmon.png" } },
+	["shark"] = { label = "Tubarão", weight = 7500, client = { image = "nui://mri_Qbox/images/items/shark.png" } },
+	["trout"] = { label = "Truta", weight = 750, client = { image = "nui://mri_Qbox/images/items/trout.png" } },
+	["tuna"] = { label = "Atum", weight = 10000, client = { image = "nui://mri_Qbox/images/items/tuna.png" } },
 -- mecânica
 	["harness"] = {
 		label = "Cinto de Corrida",
@@ -1883,7 +2100,7 @@ return {
 		close = true,
 		description = "Cinto de corrida para que você permaneça no carro independentemente.",
 		client = {
-			image = "harness.png",
+			image = "nui://mri_Qbox/images/items/harness.png",
 		},
 	},
 	["cleaningkit"] = {
@@ -1893,7 +2110,7 @@ return {
 		close = true,
 		description = "Um pano de microfibra com um pouco de sabão fará o seu carro brilhar novamente!",
 		client = {
-			image = "cleaningkit.png",
+			image = "nui://mri_Qbox/images/items/cleaningkit.png",
 		},
 	},
 	["repairkit"] = {
@@ -1903,7 +2120,7 @@ return {
 		close = true,
 		description = "Uma caixa de ferramentas com coisas para reparar seu veículo",
 		client = {
-			image = "repairkit.png",
+			image = "nui://mri_Qbox/images/items/repairkit.png",
 		},
 	},
 	["advancedrepairkit"] = {
@@ -1913,7 +2130,7 @@ return {
 		close = true,
 		description = "Uma caixa de ferramentas com coisas para reparar seu veículo",
 		client = {
-			image = "advancedkit.png",
+			image = "nui://mri_Qbox/images/items/advancedkit.png",
 		},
 	},
 	["nitrous"] = {
@@ -1923,7 +2140,7 @@ return {
 		close = true,
 		description = "Acelere, pedal do acelerador! :D",
 		client = {
-			image = "nitrous.png",
+			image = "nui://mri_Qbox/images/items/nitrous.png",
 		},
 	},
 	["tow_rope"] = {
@@ -1936,6 +2153,9 @@ return {
 		server = {
 			export = "mri_Qtowing.useRope",
 		},
+		client = {
+			image = "nui://mri_Qbox/images/items/tow_rope.png",
+		},
 	},
 	["racing_gps"] = {
 		label = "GPS de Corrida",
@@ -1944,7 +2164,7 @@ return {
 		close = true,
 		description = "Vrum vrum.",
 		client = {
-			image = "racing_gps.png",
+			image = "nui://mri_Qbox/images/items/racing_gps.png",
 		},
 	},
 	["driftchip"] = {
@@ -1955,6 +2175,9 @@ return {
 		close = true,
 		allowArmed = true,
 		description = "Use isso para ajustar a ECU para ativar ou desativar o modo de drift",
+		client = {
+			image = "nui://mri_Qbox/images/items/driftchip.png",
+		},
 	},
 	["driftchipbox"] = {
 		label = "Drift Chip Box",
@@ -1963,6 +2186,9 @@ return {
 		close = true,
 		allowArmed = true,
 		description = "Contém um chip de drift",
+		client = {
+			image = "nui://mri_Qbox/images/items/driftchipbox.png",
+		},
 	},
 -- prisão
 	-- pickle_prisons
@@ -1973,6 +2199,9 @@ return {
 		stack = false,
 		close = false,
 		description = "Diggy Diggy Diggy?",
+		client = {
+			image = "nui://mri_Qbox/images/items/shovel.png",
+		},
 	},
 -- petshop
 	["keepcompanionmtlion"] = {
@@ -1981,6 +2210,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Lion is your royal companion!",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionmtlion.png",
+		},
 	},
 	["keepcompanionmtlion2"] = {
 		label = "Pantera",
@@ -1988,6 +2220,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Panter is your royal companion!",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionmtlion2.png",
+		},
 	},
 	["keepcompanioncoyote"] = {
 		label = "Coiote",
@@ -1995,6 +2230,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Coyote is your royal companion!",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanioncoyote.png",
+		},
 	},
 	["keepcompanionhusky"] = {
 		label = "Husky",
@@ -2002,6 +2240,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Um cachorro que dizem ser mais inteligente que você.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionhusky.png",
+		},
 	},
 	["keepcompanionpoodle"] = {
 		label = "Poodle",
@@ -2009,6 +2250,9 @@ return {
 		stack = false,
 		close = true,
 		description = "O corte de cabelo desse doguinho é mais caro que o seu carro.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionpoodle.png",
+		},
 	},
 	["keepcompanionrottweiler"] = {
 		label = "Rottweiler",
@@ -2016,6 +2260,9 @@ return {
 		stack = false,
 		close = true,
 		description = "O melhor amigo de um açougueiro.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionrottweiler.png",
+		},
 	},
 	["keepcompanionwesty"] = {
 		label = "Westie",
@@ -2023,6 +2270,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Uma ótima raça para caçar ratos e usar suéteres fofos.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionwesty.png",
+		},
 	},
 	["keepcompanioncat"] = {
 		label = "Gato",
@@ -2030,6 +2280,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Um gato ou uma gata? Muito difícil saber.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanioncat.png",
+		},
 	},
 	["keepcompanionpug"] = {
 		label = "Pug",
@@ -2037,6 +2290,9 @@ return {
 		stack = false,
 		close = true,
 		description = "O ronco dele assombra você durante o sono.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionpug.png",
+		},
 	},
 	["keepcompanionretriever"] = {
 		label = "Retriever",
@@ -2044,6 +2300,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Cachorro favorito da América.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionretriever.png",
+		},
 	},
 	["keepcompanionshepherd"] = {
 		label = "Border Collie",
@@ -2051,6 +2310,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Útil para ouvir seu bando de ovelhas.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionshepherd.png",
+		},
 	},
 	["keepcompanionrabbit"] = {
 		label = "Coelho",
@@ -2058,6 +2320,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Parece ser fofinho mas é só um rato grande.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionrabbit.png",
+		},
 	},
 	["keepcompanionhen"] = {
 		label = "Galinha",
@@ -2065,6 +2330,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Um melhor amigo e almoço. Dois por um!",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionhen.png",
+		},
 	},
 	["keepcompanionrat"] = {
 		label = "Rato",
@@ -2072,6 +2340,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Pode ser o maior cozinheiro do mundo ou um rato mesmo.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionrat.png",
+		},
 	},
 	["keepcompanionk9unit"] = {
 		label = "K9 Unidade Malinois",
@@ -2079,6 +2350,9 @@ return {
 		stack = false,
 		close = true,
 		description = "O melhor amigo viciado de um policial.",
+		client = {
+			image = "nui://mri_Qbox/images/items/keepcompanionk9unit.png",
+		},
 	},
 	--- pet items ----
 	["petfood"] = {
@@ -2087,6 +2361,9 @@ return {
 		stack = true,
 		close = true,
 		description = "Comidinha para seu pet.",
+		client = {
+			image = "nui://mri_Qbox/images/items/petfood.png",
+		},
 	},
 	["collarpet"] = {
 		label = "Coleira de Pet",
@@ -2094,6 +2371,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Renomeie seu animal de estimação.",
+		client = {
+			image = "nui://mri_Qbox/images/items/collarpet.png",
+		},
 	},
 	["firstaidforpet"] = {
 		label = "Kit Veterinário",
@@ -2101,6 +2381,9 @@ return {
 		stack = true,
 		close = true,
 		description = "Traga seu animal de estimação de volta dos mortos de novo e de novo.",
+		client = {
+			image = "nui://mri_Qbox/images/items/firstaidforpet.png",
+		},
 	},
 	["petnametag"] = {
 		label = "Tag de Pet",
@@ -2108,6 +2391,9 @@ return {
 		stack = true,
 		close = true,
 		description = "Renomeie seu animal de estimação.",
+		client = {
+			image = "nui://mri_Qbox/images/items/petnametag.png",
+		},
 	},
 	["petwaterbottleportable"] = {
 		label = "Água para Pet",
@@ -2115,6 +2401,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Água para seu animal de estimação. Pare de tentar beber isso.",
+		client = {
+			image = "nui://mri_Qbox/images/items/petwaterbottleportable.png",
+		},
 	},
 	["petgroomingkit"] = {
 		label = "Kit de preparação para animais de estimação",
@@ -2122,6 +2411,9 @@ return {
 		stack = false,
 		close = true,
 		description = "Agora seu animal de estimação pode passar uma verificação de ondas.",
+		client = {
+			image = "nui://mri_Qbox/images/items/petgroomingkit.png",
+		},
 	},
 -- placeable items
 	["prop_cone_small"] = {
@@ -2134,6 +2426,7 @@ return {
 		close = true,
 		allowArmed = false,
 		client = {
+			image = "nui://mri_Qbox/images/items/prop_cone_small.png",
 			anim = { dict = "anim@mp_snowball", clip = "pickup_snowball" },
 			disable = { move = true, car = true, combat = true },
 			usetime = 900,
@@ -2153,6 +2446,7 @@ return {
 		close = true,
 		allowArmed = false,
 		client = {
+			image = "nui://mri_Qbox/images/items/prop_cone_large.png",
 			anim = { dict = "anim@mp_snowball", clip = "pickup_snowball" },
 			disable = { move = true, car = true, combat = true },
 			usetime = 900,
@@ -2172,6 +2466,7 @@ return {
 		close = true,
 		allowArmed = false,
 		client = {
+			image = "nui://mri_Qbox/images/items/prop_police_barrier.png",
 			anim = { dict = "anim@mp_snowball", clip = "pickup_snowball" },
 			disable = { move = true, car = true, combat = true },
 			usetime = 900,
@@ -2191,6 +2486,7 @@ return {
 		close = true,
 		allowArmed = false,
 		client = {
+			image = "nui://mri_Qbox/images/items/prop_barrier_small.png",
 			anim = { dict = "anim@mp_snowball", clip = "pickup_snowball" },
 			disable = { move = true, car = true, combat = true },
 			usetime = 900,
@@ -2210,6 +2506,7 @@ return {
 		close = true,
 		allowArmed = false,
 		client = {
+			image = "nui://mri_Qbox/images/items/prop_barrier_medium.png",
 			anim = { dict = "anim@mp_snowball", clip = "pickup_snowball" },
 			disable = { move = true, car = true, combat = true },
 			usetime = 900,
@@ -2229,6 +2526,7 @@ return {
 		close = true,
 		allowArmed = false,
 		client = {
+			image = "nui://mri_Qbox/images/items/prop_barrier_large.png",
 			anim = { dict = "anim@mp_snowball", clip = "pickup_snowball" },
 			disable = { move = true, car = true, combat = true },
 			usetime = 900,
@@ -2248,6 +2546,7 @@ return {
 		close = true,
 		allowArmed = false,
 		client = {
+			image = "nui://mri_Qbox/images/items/prop_worklight_large.png",
 			anim = { dict = "anim@mp_snowball", clip = "pickup_snowball" },
 			disable = { move = true, car = true, combat = true },
 			usetime = 900,
@@ -2267,6 +2566,7 @@ return {
 		close = true,
 		allowArmed = false,
 		client = {
+			image = "nui://mri_Qbox/images/items/prop_worklight_small.png",
 			anim = { dict = "anim@mp_snowball", clip = "pickup_snowball" },
 			disable = { move = true, car = true, combat = true },
 			usetime = 900,
@@ -2284,7 +2584,7 @@ return {
         close = false,
         description = "Uma caixa de Materiais Recicláveis",
         client = {
-            image = "recyclablematerial.png",
+            image = "nui://mri_Qbox/images/items/recyclablematerial.png",
         }
     },
 }

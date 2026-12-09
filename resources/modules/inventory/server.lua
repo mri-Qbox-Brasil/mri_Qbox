@@ -179,6 +179,25 @@ local function loadFile(catalog)
         end
     end
 
+    -- same photos as ox_inventory mri/data.lua
+    if catalog == 'items' or catalog == 'weapons' then
+        local imagesRaw = LoadResourceFile(GetCurrentResourceName(), LAYER_FILE:format('images'))
+        local imagesChunk = imagesRaw and load(imagesRaw)
+        local names = imagesChunk and imagesChunk() or {}
+        local function setImage(id, entry)
+            if not names[id] or type(entry) ~= 'table' or entry.client and entry.client.image then return end
+            entry.client = entry.client or {}
+            entry.client.image = ('nui://mri_Qbox/images/items/%s.png'):format(id)
+        end
+        for id, entry in pairs(data) do
+            if catalog == 'weapons' then
+                for name, weapon in pairs(entry) do setImage(name, weapon) end
+            else
+                setImage(id, entry)
+            end
+        end
+    end
+
     fileCache[catalog] = data
     return data
 end
@@ -224,6 +243,17 @@ local function cleanId(catalog, id)
     return id
 end
 
+-- an item with a photo in images/items points at it, whoever registers it
+local function fillImage(id, item, base)
+    if item.client and item.client.image or base and base.client and base.client.image then return false end
+    local res = GetCurrentResourceName()
+    local file = ('images/items/%s.png'):format(id)
+    if not LoadResourceFile(res, file) then return false end
+    item.client = item.client or {}
+    item.client.image = ('nui://%s/%s'):format(res, file)
+    return true
+end
+
 -- One path for the editor, the exports and the console: validate, keep the smallest patch, publish.
 ---@return boolean ok, string idOrMessage
 local function saveEntry(catalog, id, value)
@@ -234,6 +264,7 @@ local function saveEntry(catalog, id, value)
 
     local edits = saved[catalog] or {}
     local base = baseEntries(catalog)[id]
+    if catalog == 'items' then fillImage(id, value, base) end
 
     -- a file entry keeps only what changed; a new one is saved whole
     if base ~= nil then
@@ -451,6 +482,36 @@ lib.callback.register('mri_Qbox:inventory:externalShops', function(source)
         return a.label:lower() < b.label:lower()
     end)
     return { success = true, shops = all }
+end)
+
+-- garbage names its photo in metadata.image, always read from ox_inventory's folder; imageurl points at ours
+local function registerGarbageHook()
+    if GetResourceState('ox_inventory') ~= 'started' then return end
+    exports.ox_inventory:registerHook('createItem', function(payload)
+        local metadata = payload.metadata
+        if type(metadata.image) ~= 'string' or metadata.imageurl then return end
+        local res = GetCurrentResourceName()
+        local file = ('images/items/%s.png'):format(metadata.image)
+        if not LoadResourceFile(res, file) then return end
+        metadata.imageurl = ('nui://%s/%s'):format(res, file)
+        return metadata
+    end, { itemFilter = { garbage = true } })
+end
+
+registerGarbageHook()
+AddEventHandler('onServerResourceStart', function(name)
+    if name == 'ox_inventory' then registerGarbageHook() end
+end)
+
+-- items saved before the photos moved here
+CreateThread(function()
+    local items, changed = saved.items, false
+    if not items then return end
+    local base = baseEntries('items')
+    for id, item in pairs(items) do
+        if type(item) == 'table' and fillImage(id, item, base[id]) then changed = true end
+    end
+    if changed then publish('items') end
 end)
 
 exports('GetInventoryEntry', getEntry)
