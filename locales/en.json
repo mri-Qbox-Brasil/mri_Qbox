@@ -23,6 +23,25 @@
         "test_busy": "Finish the current encounter before calling another one.",
         "test_no_model": "No valid hooker model in the panel."
     },
+    "combatlog": {
+        "title": "Player disconnected",
+        "target": "View information",
+        "copy": "Copy information",
+        "copied": "Player information copied.",
+        "board": "DISCONNECTED",
+        "name": "Character name",
+        "reason": "Reason",
+        "time": "Time",
+        "license": "License",
+        "reason_afk": "Kicked for being AFK",
+        "reason_banned": "Banned",
+        "reason_exploit": "Exploit",
+        "reason_kicked": "Kicked",
+        "reason_crash": "Game crash",
+        "reason_timeout": "Timed out",
+        "reason_quit": "Quit the game",
+        "reason_unknown": "Unknown"
+    },
     "weaponthrow": {
         "keybind": "Throw the weapon",
         "pickup": "Pick up the weapon",

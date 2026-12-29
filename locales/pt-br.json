@@ -23,6 +23,25 @@
         "test_busy": "Termine o encontro atual antes de chamar outra.",
         "test_no_model": "Nenhum modelo de prostituta válido no painel."
     },
+    "combatlog": {
+        "title": "Jogador desconectado",
+        "target": "Ver informações",
+        "copy": "Copiar informações",
+        "copied": "Informações do jogador copiadas.",
+        "board": "DESCONECTADO",
+        "name": "Nome do personagem",
+        "reason": "Motivo",
+        "time": "Horário",
+        "license": "Licença",
+        "reason_afk": "Expulso por ficar AFK",
+        "reason_banned": "Banido",
+        "reason_exploit": "Exploit",
+        "reason_kicked": "Expulso",
+        "reason_crash": "Crash do jogo",
+        "reason_timeout": "Conexão caiu",
+        "reason_quit": "Saiu do jogo",
+        "reason_unknown": "Desconhecido"
+    },
     "weaponthrow": {
         "keybind": "Arremessar a arma",
         "pickup": "Pegar a arma",
