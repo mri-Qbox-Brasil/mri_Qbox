@@ -941,6 +941,47 @@ return {
 			image = "nui://mri_Qbox/images/items/wood.png",
 		},
 	},
+-- mergulho
+	["diving_gear"] = {
+		label = "Equipamento de mergulho",
+		weight = 10000,
+		stack = false,
+		close = true,
+		description = "Máscara e cilindro. Encha o cilindro antes de vestir.",
+		client = {
+			image = "nui://mri_Qbox/images/items/diving_gear.png",
+		},
+	},
+	["diving_fill"] = {
+		label = "Carga de ar",
+		weight = 3000,
+		stack = true,
+		close = true,
+		description = "Enche o cilindro do equipamento de mergulho.",
+		client = {
+			image = "nui://mri_Qbox/images/items/diving_fill.png",
+		},
+	},
+	["antipatharia_coral"] = {
+		label = "Coral negro",
+		weight = 1000,
+		stack = true,
+		close = true,
+		description = "Coral escuro do fundo do mar.",
+		client = {
+			image = "nui://mri_Qbox/images/items/antipatharia_coral.png",
+		},
+	},
+	["dendrogyra_coral"] = {
+		label = "Coral pilar",
+		weight = 1000,
+		stack = true,
+		close = true,
+		description = "Coral em forma de coluna.",
+		client = {
+			image = "nui://mri_Qbox/images/items/dendrogyra_coral.png",
+		},
+	},
 -- diversos
 	["money"] = {
 		label = "Dinheiro",
