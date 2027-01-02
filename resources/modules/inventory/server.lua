@@ -174,6 +174,11 @@ local function loadFile(catalog)
                     data[id] = entry
                 end
             end
+            if catalog == 'items' and not replace then
+                -- older ox_inventory has no such export
+                local okRemoved, removed = pcall(function() return exports.ox_inventory:MriRemovedStock() end)
+                for id in pairs(okRemoved and removed or {}) do data[id] = nil end
+            end
         else
             lib.print.error(('não deu pra ler %s: %s'):format(layerFile, entries))
         end

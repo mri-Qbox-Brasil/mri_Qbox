@@ -11,7 +11,7 @@ return {
 		name = 'Loja de Conveniência',
 		inventory = {
 			{ name = 'burger', price = 10 },
-			{ name = 'water', price = 10 },
+			{ name = 'water_bottle', price = 10 },
 			{ name = 'cola', price = 10 },
 		}, locations = {
 			vec3(25.7, -1347.3, 29.49),
@@ -43,7 +43,7 @@ return {
 	Liquor = {
 		name = 'Loja de Bebidas',
 		inventory = {
-			{ name = 'water', price = 10 },
+			{ name = 'water_bottle', price = 10 },
 			{ name = 'cola', price = 10 },
 			{ name = 'burger', price = 15 },
 		}, locations = {
@@ -117,7 +117,7 @@ return {
 	VendingMachineWater = {
 		name = 'Máquina de Água',
 		inventory = {
-			{ name = 'water', price = 4 },
+			{ name = 'water_bottle', price = 4 },
 		},
 		model = {
 			'prop_vend_water_01'
