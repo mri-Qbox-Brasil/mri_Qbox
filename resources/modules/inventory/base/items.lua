@@ -620,6 +620,9 @@ return {
 		client = {
 			image = "nui://mri_Qbox/images/items/phone_black.png",
 		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
 	},
 	["phone_blue"] = {
 		label = "Celular Azul",
@@ -631,6 +634,9 @@ return {
 		server = { export = "sd-phone.usePhone_blue" },
 		client = {
 			image = "nui://mri_Qbox/images/items/phone_blue.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
 		},
 	},
 	["phone_green"] = {
@@ -644,6 +650,9 @@ return {
 		client = {
 			image = "nui://mri_Qbox/images/items/phone_green.png",
 		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
 	},
 	["phone_orange"] = {
 		label = "Celular Laranja",
@@ -655,6 +664,9 @@ return {
 		server = { export = "sd-phone.usePhone_orange" },
 		client = {
 			image = "nui://mri_Qbox/images/items/phone_orange.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
 		},
 	},
 	["phone_pink"] = {
@@ -668,6 +680,9 @@ return {
 		client = {
 			image = "nui://mri_Qbox/images/items/phone_pink.png",
 		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
 	},
 	["phone_purple"] = {
 		label = "Celular Roxo",
@@ -679,6 +694,9 @@ return {
 		server = { export = "sd-phone.usePhone_purple" },
 		client = {
 			image = "nui://mri_Qbox/images/items/phone_purple.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
 		},
 	},
 	["phone_red"] = {
@@ -692,6 +710,9 @@ return {
 		client = {
 			image = "nui://mri_Qbox/images/items/phone_red.png",
 		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
 	},
 	["phone_yellow"] = {
 		label = "Celular Amarelo",
@@ -703,6 +724,2208 @@ return {
 		server = { export = "sd-phone.usePhone_yellow" },
 		client = {
 			image = "nui://mri_Qbox/images/items/phone_yellow.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_white"] = {
+		label = "Celular Branco",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_white" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_white.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_silver"] = {
+		label = "Celular Prata",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_silver" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_silver.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_graphite"] = {
+		label = "Celular Grafite",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_graphite" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_graphite.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_titanium"] = {
+		label = "Celular Titânio",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_titanium" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_titanium.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_gold"] = {
+		label = "Celular Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_gold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_gold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_rosegold"] = {
+		label = "Celular Ouro Rosé",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_rosegold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_rosegold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_bronze"] = {
+		label = "Celular Bronze",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_bronze" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_bronze.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_mocha"] = {
+		label = "Celular Mocha",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_mocha" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_mocha.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_cream"] = {
+		label = "Celular Creme",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_cream" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_cream.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_burgundy"] = {
+		label = "Celular Bordô",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_burgundy" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_burgundy.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_coral"] = {
+		label = "Celular Coral",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_coral" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_coral.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_peach"] = {
+		label = "Celular Pêssego",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_peach" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_peach.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_lime"] = {
+		label = "Celular Lima",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_lime" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_lime.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_mint"] = {
+		label = "Celular Menta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_mint" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_mint.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_sage"] = {
+		label = "Celular Sálvia",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_sage" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_sage.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_forest"] = {
+		label = "Celular Verde Floresta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_forest" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_forest.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_teal"] = {
+		label = "Celular Verde-azulado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_teal" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_teal.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_cyan"] = {
+		label = "Celular Ciano",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_cyan" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_cyan.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_skyblue"] = {
+		label = "Celular Azul-celeste",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_skyblue" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_skyblue.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_navy"] = {
+		label = "Celular Azul-marinho",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_navy" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_navy.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_indigo"] = {
+		label = "Celular Índigo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_indigo" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_indigo.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_lavender"] = {
+		label = "Celular Lavanda",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_lavender" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_lavender.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_magenta"] = {
+		label = "Celular Magenta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_magenta" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_magenta.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_rose"] = {
+		label = "Celular Rosé",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_rose" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_rose.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_jetblack"] = {
+		label = "Celular Preto Brilhante",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_jetblack" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_jetblack.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_pearl"] = {
+		label = "Celular Pérola",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_pearl" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_pearl.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_ruby"] = {
+		label = "Celular Rubi",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_ruby" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_ruby.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_sapphire"] = {
+		label = "Celular Safira",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_sapphire" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_sapphire.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_blackgold"] = {
+		label = "Celular Preto e Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_blackgold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_blackgold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_whitegold"] = {
+		label = "Celular Branco e Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_whitegold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_whitegold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_leather_brown"] = {
+		label = "Celular Couro Marrom",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_leather_brown" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_leather_brown.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_leather_black"] = {
+		label = "Celular Couro Preto",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_leather_black" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_leather_black.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_leather_tan"] = {
+		label = "Celular Couro Caramelo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_leather_tan" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_leather_tan.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_black"] = {
+		label = "Celular Dobrável Preto",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_black" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_black.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_blue"] = {
+		label = "Celular Dobrável Azul",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_blue" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_blue.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_green"] = {
+		label = "Celular Dobrável Verde",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_green" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_green.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_orange"] = {
+		label = "Celular Dobrável Laranja",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_orange" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_orange.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_pink"] = {
+		label = "Celular Dobrável Rosa",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_pink" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_pink.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_purple"] = {
+		label = "Celular Dobrável Roxo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_purple" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_purple.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_red"] = {
+		label = "Celular Dobrável Vermelho",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_red" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_red.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_yellow"] = {
+		label = "Celular Dobrável Amarelo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_yellow" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_yellow.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_white"] = {
+		label = "Celular Dobrável Branco",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_white" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_white.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_silver"] = {
+		label = "Celular Dobrável Prata",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_silver" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_silver.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_graphite"] = {
+		label = "Celular Dobrável Grafite",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_graphite" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_graphite.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_titanium"] = {
+		label = "Celular Dobrável Titânio",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_titanium" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_titanium.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_gold"] = {
+		label = "Celular Dobrável Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_gold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_gold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_rosegold"] = {
+		label = "Celular Dobrável Ouro Rosé",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_rosegold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_rosegold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_bronze"] = {
+		label = "Celular Dobrável Bronze",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_bronze" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_bronze.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_mocha"] = {
+		label = "Celular Dobrável Mocha",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_mocha" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_mocha.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_cream"] = {
+		label = "Celular Dobrável Creme",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_cream" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_cream.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_burgundy"] = {
+		label = "Celular Dobrável Bordô",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_burgundy" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_burgundy.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_coral"] = {
+		label = "Celular Dobrável Coral",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_coral" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_coral.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_peach"] = {
+		label = "Celular Dobrável Pêssego",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_peach" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_peach.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_lime"] = {
+		label = "Celular Dobrável Lima",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_lime" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_lime.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_mint"] = {
+		label = "Celular Dobrável Menta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_mint" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_mint.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_sage"] = {
+		label = "Celular Dobrável Sálvia",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_sage" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_sage.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_forest"] = {
+		label = "Celular Dobrável Verde Floresta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_forest" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_forest.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_teal"] = {
+		label = "Celular Dobrável Verde-azulado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_teal" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_teal.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_cyan"] = {
+		label = "Celular Dobrável Ciano",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_cyan" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_cyan.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_skyblue"] = {
+		label = "Celular Dobrável Azul-celeste",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_skyblue" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_skyblue.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_navy"] = {
+		label = "Celular Dobrável Azul-marinho",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_navy" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_navy.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_indigo"] = {
+		label = "Celular Dobrável Índigo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_indigo" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_indigo.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_lavender"] = {
+		label = "Celular Dobrável Lavanda",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_lavender" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_lavender.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_magenta"] = {
+		label = "Celular Dobrável Magenta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_magenta" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_magenta.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_rose"] = {
+		label = "Celular Dobrável Rosé",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_rose" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_rose.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_jetblack"] = {
+		label = "Celular Dobrável Preto Brilhante",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_jetblack" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_jetblack.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_pearl"] = {
+		label = "Celular Dobrável Pérola",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_pearl" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_pearl.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_ruby"] = {
+		label = "Celular Dobrável Rubi",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_ruby" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_ruby.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_sapphire"] = {
+		label = "Celular Dobrável Safira",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_sapphire" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_sapphire.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_blackgold"] = {
+		label = "Celular Dobrável Preto e Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_blackgold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_blackgold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_whitegold"] = {
+		label = "Celular Dobrável Branco e Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_whitegold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_whitegold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_leather_brown"] = {
+		label = "Celular Dobrável Couro Marrom",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_leather_brown" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_leather_brown.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_leather_black"] = {
+		label = "Celular Dobrável Couro Preto",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_leather_black" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_leather_black.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_fold_leather_tan"] = {
+		label = "Celular Dobrável Couro Caramelo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_fold_leather_tan" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_fold_leather_tan.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_black"] = {
+		label = "Celular Slate Preto",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_black" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_black.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_blue"] = {
+		label = "Celular Slate Azul",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_blue" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_blue.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_green"] = {
+		label = "Celular Slate Verde",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_green" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_green.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_orange"] = {
+		label = "Celular Slate Laranja",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_orange" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_orange.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_pink"] = {
+		label = "Celular Slate Rosa",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_pink" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_pink.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_purple"] = {
+		label = "Celular Slate Roxo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_purple" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_purple.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_red"] = {
+		label = "Celular Slate Vermelho",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_red" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_red.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_yellow"] = {
+		label = "Celular Slate Amarelo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_yellow" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_yellow.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_white"] = {
+		label = "Celular Slate Branco",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_white" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_white.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_silver"] = {
+		label = "Celular Slate Prata",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_silver" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_silver.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_graphite"] = {
+		label = "Celular Slate Grafite",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_graphite" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_graphite.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_titanium"] = {
+		label = "Celular Slate Titânio",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_titanium" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_titanium.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_gold"] = {
+		label = "Celular Slate Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_gold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_gold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_rosegold"] = {
+		label = "Celular Slate Ouro Rosé",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_rosegold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_rosegold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_bronze"] = {
+		label = "Celular Slate Bronze",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_bronze" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_bronze.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_mocha"] = {
+		label = "Celular Slate Mocha",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_mocha" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_mocha.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_cream"] = {
+		label = "Celular Slate Creme",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_cream" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_cream.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_burgundy"] = {
+		label = "Celular Slate Bordô",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_burgundy" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_burgundy.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_coral"] = {
+		label = "Celular Slate Coral",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_coral" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_coral.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_peach"] = {
+		label = "Celular Slate Pêssego",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_peach" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_peach.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_lime"] = {
+		label = "Celular Slate Lima",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_lime" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_lime.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_mint"] = {
+		label = "Celular Slate Menta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_mint" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_mint.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_sage"] = {
+		label = "Celular Slate Sálvia",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_sage" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_sage.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_forest"] = {
+		label = "Celular Slate Verde Floresta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_forest" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_forest.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_teal"] = {
+		label = "Celular Slate Verde-azulado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_teal" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_teal.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_cyan"] = {
+		label = "Celular Slate Ciano",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_cyan" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_cyan.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_skyblue"] = {
+		label = "Celular Slate Azul-celeste",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_skyblue" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_skyblue.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_navy"] = {
+		label = "Celular Slate Azul-marinho",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_navy" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_navy.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_indigo"] = {
+		label = "Celular Slate Índigo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_indigo" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_indigo.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_lavender"] = {
+		label = "Celular Slate Lavanda",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_lavender" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_lavender.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_magenta"] = {
+		label = "Celular Slate Magenta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_magenta" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_magenta.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_rose"] = {
+		label = "Celular Slate Rosé",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_rose" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_rose.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_jetblack"] = {
+		label = "Celular Slate Preto Brilhante",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_jetblack" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_jetblack.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_pearl"] = {
+		label = "Celular Slate Pérola",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_pearl" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_pearl.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_ruby"] = {
+		label = "Celular Slate Rubi",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_ruby" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_ruby.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_sapphire"] = {
+		label = "Celular Slate Safira",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_sapphire" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_sapphire.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_blackgold"] = {
+		label = "Celular Slate Preto e Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_blackgold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_blackgold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_whitegold"] = {
+		label = "Celular Slate Branco e Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_whitegold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_whitegold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_leather_brown"] = {
+		label = "Celular Slate Couro Marrom",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_leather_brown" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_leather_brown.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_leather_black"] = {
+		label = "Celular Slate Couro Preto",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_leather_black" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_leather_black.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_leather_tan"] = {
+		label = "Celular Slate Couro Caramelo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_leather_tan" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_leather_tan.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_black"] = {
+		label = "Celular Slate Dobrável Preto",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_black" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_black.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_blue"] = {
+		label = "Celular Slate Dobrável Azul",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_blue" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_blue.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_green"] = {
+		label = "Celular Slate Dobrável Verde",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_green" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_green.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_orange"] = {
+		label = "Celular Slate Dobrável Laranja",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_orange" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_orange.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_pink"] = {
+		label = "Celular Slate Dobrável Rosa",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_pink" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_pink.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_purple"] = {
+		label = "Celular Slate Dobrável Roxo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_purple" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_purple.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_red"] = {
+		label = "Celular Slate Dobrável Vermelho",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_red" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_red.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_yellow"] = {
+		label = "Celular Slate Dobrável Amarelo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_yellow" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_yellow.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_white"] = {
+		label = "Celular Slate Dobrável Branco",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_white" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_white.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_silver"] = {
+		label = "Celular Slate Dobrável Prata",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_silver" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_silver.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_graphite"] = {
+		label = "Celular Slate Dobrável Grafite",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_graphite" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_graphite.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_titanium"] = {
+		label = "Celular Slate Dobrável Titânio",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_titanium" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_titanium.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_gold"] = {
+		label = "Celular Slate Dobrável Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_gold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_gold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_rosegold"] = {
+		label = "Celular Slate Dobrável Ouro Rosé",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_rosegold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_rosegold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_bronze"] = {
+		label = "Celular Slate Dobrável Bronze",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_bronze" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_bronze.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_mocha"] = {
+		label = "Celular Slate Dobrável Mocha",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_mocha" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_mocha.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_cream"] = {
+		label = "Celular Slate Dobrável Creme",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_cream" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_cream.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_burgundy"] = {
+		label = "Celular Slate Dobrável Bordô",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_burgundy" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_burgundy.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_coral"] = {
+		label = "Celular Slate Dobrável Coral",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_coral" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_coral.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_peach"] = {
+		label = "Celular Slate Dobrável Pêssego",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_peach" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_peach.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_lime"] = {
+		label = "Celular Slate Dobrável Lima",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_lime" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_lime.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_mint"] = {
+		label = "Celular Slate Dobrável Menta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_mint" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_mint.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_sage"] = {
+		label = "Celular Slate Dobrável Sálvia",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_sage" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_sage.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_forest"] = {
+		label = "Celular Slate Dobrável Verde Floresta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_forest" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_forest.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_teal"] = {
+		label = "Celular Slate Dobrável Verde-azulado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_teal" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_teal.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_cyan"] = {
+		label = "Celular Slate Dobrável Ciano",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_cyan" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_cyan.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_skyblue"] = {
+		label = "Celular Slate Dobrável Azul-celeste",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_skyblue" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_skyblue.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_navy"] = {
+		label = "Celular Slate Dobrável Azul-marinho",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_navy" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_navy.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_indigo"] = {
+		label = "Celular Slate Dobrável Índigo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_indigo" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_indigo.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_lavender"] = {
+		label = "Celular Slate Dobrável Lavanda",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_lavender" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_lavender.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_magenta"] = {
+		label = "Celular Slate Dobrável Magenta",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_magenta" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_magenta.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_rose"] = {
+		label = "Celular Slate Dobrável Rosé",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_rose" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_rose.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_jetblack"] = {
+		label = "Celular Slate Dobrável Preto Brilhante",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_jetblack" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_jetblack.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_pearl"] = {
+		label = "Celular Slate Dobrável Pérola",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_pearl" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_pearl.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_ruby"] = {
+		label = "Celular Slate Dobrável Rubi",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_ruby" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_ruby.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_sapphire"] = {
+		label = "Celular Slate Dobrável Safira",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_sapphire" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_sapphire.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_blackgold"] = {
+		label = "Celular Slate Dobrável Preto e Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_blackgold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_blackgold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_whitegold"] = {
+		label = "Celular Slate Dobrável Branco e Dourado",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_whitegold" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_whitegold.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_leather_brown"] = {
+		label = "Celular Slate Dobrável Couro Marrom",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_leather_brown" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_leather_brown.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_leather_black"] = {
+		label = "Celular Slate Dobrável Couro Preto",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_leather_black" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_leather_black.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_slate_fold_leather_tan"] = {
+		label = "Celular Slate Dobrável Couro Caramelo",
+		weight = 190,
+		stack = false,
+		consume = 0,
+		close = true,
+		server = { export = "sd-phone.usePhone_slate_fold_leather_tan" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_slate_fold_leather_tan.png",
+		},
+		buttons = {
+			{ label = "Capinha", action = function(slot) exports["sd-phone"]:openPhoneCaseMenu(slot) end },
+		},
+	},
+	["phone_case"] = {
+		label = "Capinha de Celular",
+		weight = 40,
+		stack = false,
+		consume = 0,
+		close = true,
+		description = "Use para colocar no seu celular",
+		server = { export = "sd-phone.usePhone_case" },
+		client = {
+			image = "nui://mri_Qbox/images/items/phone_case.png",
+		},
+		buttons = {
+			{ label = "Colocar no celular", action = function(slot) exports["sd-phone"]:fitPhoneCase(slot) end },
 		},
 	},
 	["tablet_black"] = {
